@@ -21,3 +21,9 @@ CMYK adalah konversi mentah dari warna layar, bukan profil cetak. Arus cukup jen
 - Ubin Arus tetap terbaca di atas Arang, jadi logo tidak memakai Arus terang.
 - Satu warna per bagian, tanpa gradien.
 - Mark lepas memakai Arus di latar terang, putih di latar gelap dan Arus, atau hitam untuk satu tinta.
+
+## Ikon modul
+
+Ubin ikon modul memakai Arus dan glif putih di mode terang maupun gelap, sama dengan logo `-dark`. Glif saja memakai Arus di latar terang dan Arus terang di latar `#0F1514`. Aturan lengkap dan angka kontras ada di [Pemakaian](usage.md#ikon-modul) dan [Keputusan desain](decisions.md#ikon-modul).
+
+Ubin Arus terang tidak dipakai untuk ikon modul: putih di atas Arus terang 3,41:1.
