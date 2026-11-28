@@ -2,7 +2,9 @@
 
 ## Satu logo
 
-Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu tidak mendapat mark sendiri. Produk dibedakan oleh namanya. Cara membuat mark turunan yang diuji lalu ditolak:
+Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu tidak mendapat mark sendiri. Logo resmi tetap satu: mark Z, E, dan K di dalam ubin, diikuti kata Zekaa. Produk dibedakan oleh namanya pada lockup. Mark itu tidak boleh diubah, diwarnai ulang, dilubangi sebagian, atau ditambahi glif.
+
+Cara membuat mark turunan yang diuji lalu ditolak:
 
 | Cara | Kenapa ditolak |
 |---|---|
@@ -11,6 +13,24 @@ Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu ti
 | Segitiga bawah diisi warna produk | Warna produk melebur di abu-abu dan menambah lima warna ke palet |
 | Segitiga bawah diganti bentuk lain | Bentuk pengganti hanya muat sekitar seperempat luas segitiga, tinggal bintik di 24 px |
 | Zekaaqu dengan sudut lebih lunak | Radius besar menghapus bacaan Z, E, K; radius kecil tidak cukup membedakan |
+
+Baris "Glyph produk terpisah" menolak glif sebagai pengganti atau turunan mark. Keputusan itu tidak berubah untuk logo. Yang kemudian diizinkan adalah keluarga ikon mandiri, dijelaskan di bawah.
+
+## Ikon modul
+
+Lima ikon glif mandiri membedakan modul di antarmuka: Zekaa Flow, Zekaa Give, Zekaa Impact, Zekaa Care, dan Zekaamil. Ikon ini bukan mark dan bukan lockup produk. Ia tidak menyalin monogram Z, E, K, tidak disisipkan ke dalam ubin logo, dan tidak menggantikan logo resmi di kepala aplikasi atau materi merek.
+
+Bentuknya memakai bahasa visual mark — ubin 256 dengan radius 56, kotak optik 44–212, batang sekitar 40–44, sudut luar bundar, sudut dalam tajam — supaya satu keluarga dengan logo, tanpa menyunting mark.
+
+| Perlakuan | Latar | Ubin | Glif | Kontras |
+|---|---|---|---|---|
+| Ubin, mode terang | `#F4F6F5` atau putih | Arus `#0B7A64` | putih | Putih di Arus 5,27:1 |
+| Ubin, mode gelap | `#0F1514` atau Arang `#1C2624` | Arus `#0B7A64` | putih | Putih di Arus 5,27:1 |
+| Glif saja, mode terang | `#F4F6F5` atau putih | — | Arus `#0B7A64` | Arus di `#F4F6F5` 4,86:1 |
+| Glif saja, mode gelap | `#0F1514` | — | Arus terang `#0E9D81` | Arus terang di `#0F1514` 5,41:1 |
+| Glif mono | Arus atau foto gelap | — | putih | Putih di Arus 5,27:1 |
+
+Ubin *light* dan *dark* memakai karya yang sama, seperti logo `-dark`. Ubin Arus terang ditolak: putih di atas `#0E9D81` hanya 3,41:1.
 
 ## Bentuk mark
 

@@ -7,7 +7,7 @@
 
 Berkas resmi logo Zekaa, platform untuk lembaga zakat yang menghimpun, mengelola, dan menyalurkan dana.
 
-Zekaa memakai satu logo: mark Z, E, dan K di dalam ubin Arus, diikuti kata Zekaa. Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu memakai logo yang sama dengan nama masing-masing.
+Zekaa memakai satu logo: mark Z, E, dan K di dalam ubin Arus, diikuti kata Zekaa. Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu memakai logo yang sama dengan nama masing-masing. Di antarmuka, kelima modul Flow, Give, Impact, Care, dan Zekaamil punya keluarga ikon glif mandiri; mark resmi tidak diubah.
 
 Pemakaian merek diatur di [TRADEMARK.md](TRADEMARK.md).
 
@@ -23,6 +23,7 @@ Pemakaian merek diatur di [TRADEMARK.md](TRADEMARK.md).
 | [png/](png/) | Ubin, avatar, mark, dan logo dalam resolusi tinggi | Aplikasi yang tidak menerima SVG |
 | [email/](email/) | Logo mendatar 332×88 dan ubin 32×32 dalam PNG | Kepala dan kaki email, yang tidak menampilkan SVG |
 | [social/](social/) | Gambar pratinjau tautan 1200×630: logo `-inverse` di latar Arus | `og:image` situs dan aplikasi |
+| [modules/](modules/) | Ikon modul: SVG ubin dan glif, PNG ubin 16–512 px, plus pratinjau `zekaa-modules` | Sidebar, tab, dan area antarmuka yang membedakan Flow, Give, Impact, Care, dan Zekaamil |
 | [tokens/](tokens/) | `brand.json` dan `brand.css`: warna merek, putih, hitam, dan nama font | Sumber nilai merek untuk situs dan aplikasi |
 | [guidelines/](guidelines/) | Aturan pemakaian, warna, konstruksi, alasan desain | |
 | [build/](build/) | Sumber geometri dan script build | Membangun ulang semua berkas |
@@ -41,7 +42,7 @@ Logo mendatar dan bertumpuk masing-masing punya lima varian warna.
 
 ## Panduan
 
-- [Pemakaian](guidelines/usage.md): empat bentuk logo, satuan u, jarak aman, ukuran minimum, larangan
+- [Pemakaian](guidelines/usage.md): empat bentuk logo, satuan u, jarak aman, ukuran minimum, ikon modul, larangan
 - [Warna](guidelines/color.md): Arus, Arus terang, Arang, dan warna per latar
 - [Konstruksi](guidelines/construction.md): ukuran mark dan susunan lockup
 - [Keputusan desain](guidelines/decisions.md): alasan bentuk dan percobaan yang ditolak
@@ -69,14 +70,15 @@ Repo ini satu-satunya sumber logo, turunannya, dan nilai token merek. Situs dan 
 
 ## Membangun ulang
 
-Semua SVG dibangun dari [build/mark.txt](build/mark.txt) (path mark) dan [build/wordmark.txt](build/wordmark.txt) (kata Zekaa sebagai kurva). Ubah kedua sumber itu, bukan SVG hasilnya.
+Semua SVG logo dibangun dari [build/mark.txt](build/mark.txt) (path mark) dan [build/wordmark.txt](build/wordmark.txt) (kata Zekaa sebagai kurva). Ikon modul dibangun dari [build/modules.py](build/modules.py). Ubah sumber itu, bukan SVG hasilnya.
 
 ```sh
 python3 build/build.py
+python3 build/modules.py
 python3 build/render.py
 ```
 
-`build.py` hanya butuh Python 3. Selain SVG logo, ia menulis `tokens/brand.json`, `tokens/brand.css`, dan `social/zekaa-og.svg`. `render.py` membuat PNG dan `favicon.ico` lewat Google Chrome atau Chromium headless, termasuk tiga turunan di `email/` dan `social/`. Semuanya dirender dari SVG di repo ini.
+`build.py` hanya butuh Python 3. Selain SVG logo, ia menulis `tokens/brand.json`, `tokens/brand.css`, dan `social/zekaa-og.svg`. `modules.py` menulis SVG ikon modul, PNG ubin, dan pratinjau `modules/zekaa-modules`. `render.py` membuat PNG dan `favicon.ico` lewat Google Chrome atau Chromium headless, termasuk tiga turunan di `email/` dan `social/`, serta dapat merender ulang PNG modul dari SVG yang sudah ada. Semuanya dirender dari SVG di repo ini.
 
 Turunan baru ditambahkan sebagai satu baris di daftar `RASTERS` pada `render.py`: sumber SVG, berkas tujuan, lebar, dan tinggi. Nilai token diubah di `build.py`, bukan di berkas hasilnya.
 
