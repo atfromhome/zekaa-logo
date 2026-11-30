@@ -39,7 +39,7 @@ RASTERS = [
 
 ICO_SOURCES = ["web/favicon-16.png", "web/favicon-32.png", "web/favicon-48.png"]
 
-MODULE_SLUGS = ("flow", "give", "impact", "care", "zekaamil")
+MODULE_SLUGS = ("flow", "give", "impact", "care", "zekaamil", "zekaaqu", "persona")
 MODULE_PNG_SIZES = (16, 32, 64, 128, 256, 512)
 
 
@@ -54,7 +54,7 @@ def module_rasters():
         for slug in MODULE_SLUGS
         for size in MODULE_PNG_SIZES
     ]
-    rows.append(("modules/zekaa-modules.svg", "modules/zekaa-modules.png", 1600, 1240))
+    rows.append(("modules/zekaa-modules.svg", "modules/zekaa-modules.png", 1920, 1240))
     return rows
 
 

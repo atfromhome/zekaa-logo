@@ -307,13 +307,53 @@ def symbol_amil():
     return [card, head]
 
 
+def symbol_zekaaqu():
+    """Phone: frame 40, deeper chin, screen hole that holds at 16px.
+
+    The tile also serves as the Zekaaqu app icon on a phone home screen.
+    """
+    body = rounded_rect_path(60, 44, 136, 168, 26)
+    screen = rounded_rect_path(100, 72, 56, 92, 12)
+    return {"evenodd": f"{body} {screen}"}
+
+
+def symbol_persona():
+    """Org chart: three nodes filling the 44–212 box, T-stem 32 with sharp inner corners."""
+    r = 30
+    top = circle_path(128.0, 74.0, r)       # 44–104
+    left = circle_path(74.0, 182.0, r)      # 44–104 x, 152–212 y
+    right = circle_path(182.0, 182.0, r)    # 152–212 x
+    tee = rounded_poly(
+        [
+            (112, 88),
+            (144, 88),
+            (144, 112),
+            (198, 112),
+            (198, 172),
+            (166, 172),
+            (166, 144),
+            (90, 144),
+            (90, 172),
+            (58, 172),
+            (58, 112),
+            (112, 112),
+        ],
+        [10, 10, 0, 10, 10, 10, 0, 0, 10, 10, 10, 0],
+    )
+    return [top, left, right, tee]
+
+
 MODULES = {
     "flow": {"label": "Zekaa Flow", "hint": "Dana dan arus kas", "symbol": symbol_flow},
     "give": {"label": "Zekaa Give", "hint": "Penggalangan donasi", "symbol": symbol_give},
     "impact": {"label": "Zekaa Impact", "hint": "Hasil program", "symbol": symbol_impact},
     "care": {"label": "Zekaa Care", "hint": "Layanan donatur", "symbol": symbol_care},
     "zekaamil": {"label": "Zekaamil", "hint": "Staf amil", "symbol": symbol_amil},
+    "zekaaqu": {"label": "Zekaaqu", "hint": "Aplikasi ponsel donatur", "symbol": symbol_zekaaqu},
+    "persona": {"label": "Zekaa Persona", "hint": "Modul HRD", "symbol": symbol_persona},
 }
+
+PREVIEW_SIZE = (1920, 1240)
 
 
 CHROME_CANDIDATES = [
@@ -413,13 +453,13 @@ def write_pngs(chrome: str):
 
 
 def preview_sheet(chrome: str):
-    width, height = 1600, 1240
+    width, height = PREVIEW_SIZE
     parts = [
         f'<rect width="{width}" height="{height}" fill="#E8EEEC"/>',
         CSS,
         '<text x="64" y="48" font-size="26" font-weight="800" fill="#1C2624">Ikon modul Zekaa</text>',
         '<text x="64" y="72" font-size="13" font-weight="500" fill="#5A6B67">'
-        "Keluarga glif mandiri  ·  Flow, Give, Impact, Care, Zekaamil  ·  128, 32, dan 16 px</text>",
+        "Keluarga glif mandiri  ·  Flow, Give, Impact, Care, Zekaamil, Zekaaqu, Persona  ·  128, 32, dan 16 px</text>",
     ]
 
     def band(y, bg, title, subtitle, recipe, tile_c, glyph_c, loose, text, muted):
@@ -427,7 +467,7 @@ def preview_sheet(chrome: str):
         parts.append(f'<text x="64" y="{y + 38}" font-size="20" font-weight="800" fill="{text}">{title}</text>')
         parts.append(f'<text x="64" y="{y + 60}" font-size="13" font-weight="500" fill="{muted}">{subtitle}</text>')
         parts.append(f'<text x="64" y="{y + 84}" font-size="13" font-weight="600" fill="{muted}">{recipe}</text>')
-        col_w = (width - 128) / 5
+        col_w = (width - 128) / len(MODULES)
         for row_i, (row_title, kind) in enumerate((("Ubin", "tile"), ("Glif saja", "glyph"))):
             ry = y + 112 + row_i * 210
             parts.append(f'<text x="64" y="{ry}" font-size="13" font-weight="700" fill="{text}">{row_title}</text>')

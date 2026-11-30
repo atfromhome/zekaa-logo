@@ -7,7 +7,7 @@
 
 Berkas resmi logo Zekaa, platform untuk lembaga zakat yang menghimpun, mengelola, dan menyalurkan dana.
 
-Zekaa memakai satu logo: mark Z, E, dan K di dalam ubin Arus, diikuti kata Zekaa. Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu memakai logo yang sama dengan nama masing-masing. Di antarmuka, kelima modul Flow, Give, Impact, Care, dan Zekaamil punya keluarga ikon glif mandiri; mark resmi tidak diubah.
+Zekaa memakai satu logo: mark Z, E, dan K di dalam ubin Arus, diikuti kata Zekaa. Produk Zekaa Give, Zekaa Flow, Zekaa Impact, Zekaa Care, dan aplikasi Zekaaqu memakai logo yang sama dengan nama masing-masing. Di antarmuka, tujuh ikon glif mandiri membedakan Flow, Give, Impact, Care, Zekaamil, Zekaaqu, dan Zekaa Persona; mark resmi tidak diubah. Zekaaqu adalah aplikasi ponsel untuk donatur, dan ubin ikonnya dipakai juga sebagai ikon aplikasi. Zekaa Persona adalah modul HRD.
 
 Pemakaian merek diatur di [TRADEMARK.md](TRADEMARK.md).
 
@@ -23,7 +23,7 @@ Pemakaian merek diatur di [TRADEMARK.md](TRADEMARK.md).
 | [png/](png/) | Ubin, avatar, mark, dan logo dalam resolusi tinggi | Aplikasi yang tidak menerima SVG |
 | [email/](email/) | Logo mendatar 332×88 dan ubin 32×32 dalam PNG | Kepala dan kaki email, yang tidak menampilkan SVG |
 | [social/](social/) | Gambar pratinjau tautan 1200×630: logo `-inverse` di latar Arus | `og:image` situs dan aplikasi |
-| [modules/](modules/) | Ikon modul: SVG ubin dan glif, PNG ubin 16–512 px, plus pratinjau `zekaa-modules` | Sidebar, tab, dan area antarmuka yang membedakan Flow, Give, Impact, Care, dan Zekaamil |
+| [modules/](modules/) | Ikon modul: SVG ubin dan glif, PNG ubin 16–512 px, plus pratinjau `zekaa-modules` | Sidebar, tab, dan area antarmuka yang membedakan Flow, Give, Impact, Care, Zekaamil, Zekaaqu, dan Zekaa Persona. Ubin Zekaaqu juga dipakai sebagai ikon aplikasi di layar beranda |
 | [tokens/](tokens/) | `brand.json` dan `brand.css`: warna merek, putih, hitam, dan nama font | Sumber nilai merek untuk situs dan aplikasi |
 | [guidelines/](guidelines/) | Aturan pemakaian, warna, konstruksi, alasan desain | |
 | [build/](build/) | Sumber geometri dan script build | Membangun ulang semua berkas |
