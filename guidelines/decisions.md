@@ -18,7 +18,9 @@ Baris "Glyph produk terpisah" menolak glif sebagai pengganti atau turunan mark. 
 
 ## Ikon modul
 
-Lima ikon glif mandiri membedakan modul di antarmuka: Zekaa Flow, Zekaa Give, Zekaa Impact, Zekaa Care, dan Zekaamil. Ikon ini bukan mark dan bukan lockup produk. Ia tidak menyalin monogram Z, E, K, tidak disisipkan ke dalam ubin logo, dan tidak menggantikan logo resmi di kepala aplikasi atau materi merek.
+Tujuh ikon glif mandiri membedakan modul di antarmuka: Zekaa Flow, Zekaa Give, Zekaa Impact, Zekaa Care, Zekaamil, Zekaaqu, dan Zekaa Persona. Ikon ini bukan mark dan bukan lockup produk. Ia tidak menyalin monogram Z, E, K, tidak disisipkan ke dalam ubin logo, dan tidak menggantikan logo resmi di kepala aplikasi atau materi merek.
+
+Zekaaqu adalah aplikasi ponsel untuk donatur. Ubin ikonnya (ponsel di atas Arus) boleh dipakai sebagai ikon aplikasi di layar beranda, tanpa mengubah keputusan bahwa logo resmi tetap satu. Zekaa Persona adalah modul HRD; glifnya bagan organisasi, bukan kartu identitas (itu Zekaamil) dan bukan gelembung pesan (itu Care).
 
 Bentuknya memakai bahasa visual mark — ubin 256 dengan radius 56, kotak optik 44–212, batang sekitar 40–44, sudut luar bundar, sudut dalam tajam — supaya satu keluarga dengan logo, tanpa menyunting mark.
 

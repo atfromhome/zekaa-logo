@@ -6,7 +6,7 @@
 |---|---|---|
 | Logo utama | [logo/horizontal/](../logo/horizontal/) | Bentuk bawaan: header situs, console, email, dokumen, slide, kwitansi |
 | Bertumpuk | [logo/stacked/](../logo/stacked/) | Bidang yang mendekati bujur sangkar: sampul, kartu, poster |
-| Ubin saja | [tile/](../tile/) | Favicon, app icon termasuk Zekaaqu, avatar media sosial |
+| Ubin saja | [tile/](../tile/) | Favicon, app icon merek, avatar media sosial |
 | Mark lepas | [mark/](../mark/) | Hanya bidang besar: sampul, banner, merchandise, tanda air |
 
 Bila ada kata di sampingnya, mark selalu berada di dalam ubin. Mark lepas setinggi huruf kapital di samping kata terbaca sebagai huruf Z kedua: "ZZekaa".
@@ -36,14 +36,16 @@ Diukur dari tepi ubin atau tepi tinta, bukan dari jarak aman.
 
 ## Produk dan nama
 
-- Produk memakai logo yang sama, diikuti namanya: `Zekaa Give`, `Zekaa Flow`, `Zekaa Impact`, `Zekaa Care`. Aplikasi donatur: `Zekaaqu`, satu kata. Staf amil: `Zekaamil`, satu kata.
+- Produk memakai logo yang sama, diikuti namanya: `Zekaa Give`, `Zekaa Flow`, `Zekaa Impact`, `Zekaa Care`. Aplikasi donatur: `Zekaaqu`, satu kata. Modul HRD: `Zekaa Persona`. Staf amil: `Zekaamil`, satu kata.
 - Di sidebar aplikasi, logo utama muncul sekali di kepala. Itu tetap lockup resmi, bukan ikon modul.
 - Area di dalam produk, misalnya *Give › Pembayaran*, tidak mendapat logo.
 - Nama produk ditulis dengan huruf yang sama, ukuran yang sama, dan jarak satu spasi dari kata Zekaa.
 
 ## Ikon modul
 
-Lima ikon glif mandiri di [modules/](../modules/) membedakan modul di antarmuka (sidebar, tab, daftar): Zekaa Flow, Zekaa Give, Zekaa Impact, Zekaa Care, dan Zekaamil. Ikon ini bukan mark dan tidak menggantikan logo.
+Tujuh ikon glif mandiri di [modules/](../modules/) membedakan modul di antarmuka (sidebar, tab, daftar): Zekaa Flow, Zekaa Give, Zekaa Impact, Zekaa Care, Zekaamil, Zekaaqu, dan Zekaa Persona. Ikon ini bukan mark dan tidak menggantikan logo.
+
+Zekaaqu adalah aplikasi ponsel untuk donatur, produk tersendiri di toko aplikasi. Ubin ikonnya boleh dipakai sebagai ikon aplikasi di layar beranda; itu tetap ikon modul, bukan pengganti logo resmi. Zekaa Persona adalah modul HRD.
 
 | Perlakuan | Berkas | Latar | Warna | Kontras |
 |---|---|---|---|---|
